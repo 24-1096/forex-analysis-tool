@@ -1,0 +1,2 @@
+# Forex Project
+Placeholder README.
